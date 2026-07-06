@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Savoria - An exquisite dining experience with authentic flavors, professional chefs, and a cozy atmosphere. Book your table today.">
+    <meta name="keywords" content="restaurant, fine dining, food, reservation, Italian cuisine, gourmet">
+    <meta name="author" content="Savoria Restaurant">
+    <meta name="robots" content="index, follow">
+    <title>Savoria | Fine Dining Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Mobile Menu Toggle (CSS Only - checkbox hack) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <!-- ========== NAVIGATION ========== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <i class="fas fa-utensils"></i>
+                <span>Savoria</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#menu" class="nav__link">Menu</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#gallery" class="nav__link">Gallery</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Testimonials</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <a href="#reservation" class="btn btn--primary nav__btn">Book a Table</a>
+            </div>
+
+            <label for="menu-toggle" class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </label>
+        </nav>
+    </header>
+
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero" id="home">
+            <div class="hero__overlay"></div>
+            <div class="hero__content container">
+                <span class="hero__subtitle">Welcome to Our Restaurant</span>
+                <h1 class="hero__title">Savoria</h1>
+                <p class="hero__description">Experience authentic flavors crafted with passion and served with elegance</p>
+                <div class="hero__buttons">
+                    <a href="#menu" class="btn btn--primary">View Menu</a>
+                    <a href="#reservation" class="btn btn--outline">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__images">
+                        <img src="6966574421653891.jpg" alt="Restaurant interior with elegant dining setup" class="about__img about__img--main">
+                        <img src="🤍🤍.jpg" alt="Chef preparing gourmet dish" class="about__img about__img--sub">
+                    </div>
+                    <div class="about__content">
+                        <span class="section__subtitle">Our Story</span>
+                        <h2 class="section__title">A Culinary Journey Like No Other</h2>
+                        <p class="about__text">Since 2010, Savoria has been the cornerstone of fine dining in the heart of the city. Our passionate chefs combine traditional techniques with modern innovation to create dishes that tell a story on every plate.</p>
+                        <p class="about__text">We source the finest ingredients from local farms and sustainable suppliers, ensuring each dish reflects our commitment to quality and environmental responsibility.</p>
+
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <i class="fas fa-award"></i>
+                                <span>15+ Years Excellence</span>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-leaf"></i>
+                                <span>Organic Ingredients</span>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-star"></i>
+                                <span>Michelin Recognized</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== MENU SECTION ========== -->
+        <section class="menu section" id="menu">
+            <div class="container">
+                <span class="section__subtitle">Our Menu</span>
+                <h2 class="section__title">Discover Our Specialties</h2>
+
+                <div class="menu__grid">
+                    <!-- Menu Card 1 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="I Cooked Ribeye Steak Like This — and It Changed the Way I Use My Kitchen Forever.jpg" alt="Gourmet beef steak with vegetables" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Premium Beef Steak</h3>
+                            <p class="menu__description">Tender ribeye steak with roasted vegetables and truffle butter sauce</p>
+                            <span class="menu__price">$45.99</span>
+                        </div>
+                    </article>
+
+                    <!-- Menu Card 2 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="Garden Salad (with Vinaigrette Dressing) _ Nutrition Refined.jpg" alt="Fresh Mediterranean salad" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Garden Fresh Salad</h3>
+                            <p class="menu__description">Mixed greens with cherry tomatoes, feta cheese, and balsamic vinaigrette</p>
+                            <span class="menu__price">$18.99</span>
+                        </div>
+                    </article>
+
+                    <!-- Menu Card 3 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="The Creamiest Spaghetti Carbonara Recipe You'll___.jpg" alt="Italian pasta dish with cream sauce" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Creamy Carbonara</h3>
+                            <p class="menu__description">Traditional Roman pasta with egg, pecorino cheese, and crispy guanciale</p>
+                            <span class="menu__price">$24.99</span>
+                        </div>
+                    </article>
+
+                    <!-- Menu Card 4 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="Member's Mark Farm Raised Skinless Atlantic Salmon Fillet, priced per pound.jpg" alt="Pan seared salmon fillet" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Atlantic Salmon</h3>
+                            <p class="menu__description">Pan-seared salmon with lemon dill sauce and seasonal vegetables</p>
+                            <span class="menu__price">$38.99</span>
+                        </div>
+                    </article>
+
+                    <!-- Menu Card 5 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="pizza.jpg" alt="Wood-fired gourmet pizza" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Artisan Pizza</h3>
+                            <p class="menu__description">Wood-fired pizza with San Marzano tomatoes, mozzarella, and fresh basil</p>
+                            <span class="menu__price">$22.99</span>
+                        </div>
+                    </article>
+
+                    <!-- Menu Card 6 -->
+                    <article class="menu__card">
+                        <div class="menu__img-container">
+                            <img src="Chocolate Lava Cake Recipe (Easy & Gooey Center).jpg" alt="Chocolate lava cake dessert" class="menu__img">
+                        </div>
+                        <div class="menu__content">
+                            <h3 class="menu__name">Chocolate Lava</h3>
+                            <p class="menu__description">Warm chocolate cake with molten center and vanilla gelato</p>
+                            <span class="menu__price">$14.99</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== WHY CHOOSE US SECTION ========== -->
+        <section class="features section" id="features">
+            <div class="container">
+                <span class="section__subtitle">Why Us</span>
+                <h2 class="section__title">Why Choose Our Restaurant</h2>
+
+                <div class="features__grid">
+                    <!-- Feature 1 -->
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 class="feature__title">Fresh Ingredients</h3>
+                        <p class="feature__text">We source premium, organic ingredients from local farms and trusted suppliers daily.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="feature__title">Fast Service</h3>
+                        <p class="feature__text">Our experienced team ensures prompt service without compromising on quality.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3 class="feature__title">Professional Chefs</h3>
+                        <p class="feature__text">Our award-winning chefs bring decades of culinary expertise to every dish.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="feature__title">Cozy Atmosphere</h3>
+                        <p class="feature__text">Enjoy your meal in an elegant, comfortable setting designed for memorable experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GALLERY SECTION ========== -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <span class="section__subtitle">Gallery</span>
+                <h2 class="section__title">A Glimpse Inside</h2>
+
+                <div class="gallery__grid">
+                    <figure class="gallery__item gallery__item--1">
+                        <img src="مكعم من جوه 1.jpg" alt="Elegant restaurant dining area" class="gallery__img">
+                    </figure>
+                    <figure class="gallery__item gallery__item--2">
+                        <img src="مكعم من جوه 3.jpg" alt="Artfully plated gourmet dish" class="gallery__img">
+                    </figure>
+                    <figure class="gallery__item gallery__item--3">
+                        <img src="مكعم من جوه  2.jpg" alt="Chef preparing food in kitchen" class="gallery__img">
+                    </figure>
+                    <figure class="gallery__item gallery__item--4">
+                        <img src="مكعم من جوه 4.jpg" alt="Fine dining table setting" class="gallery__img">
+                    </figure>
+                    <figure class="gallery__item gallery__item--5">
+                        <img src="مكعم من جوه 5.jpg" alt="Beautiful dessert presentation" class="gallery__img">
+                    </figure>
+                    <figure class="gallery__item gallery__item--6">
+                        <img src="مكعم من جوه 6.jpg" alt="Restaurant bar and lounge area" class="gallery__img">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <span class="section__subtitle">Testimonials</span>
+                <h2 class="section__title">What Our Guests Say</h2>
+
+                <div class="testimonials__grid">
+                    <!-- Testimonial 1 -->
+                    <article class="testimonial__card">
+                        <div class="testimonial__header">
+                            <img src="girl 1.jpg" alt="Sarah Mitchell profile photo" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Sarah Mitchell</h4>
+                                <div class="testimonial__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial__text">"An absolutely incredible dining experience! The flavors were exquisite, and the service was impeccable. This is now my favorite restaurant in the city."</blockquote>
+                    </article>
+
+                    <!-- Testimonial 2 -->
+                    <article class="testimonial__card">
+                        <div class="testimonial__header">
+                            <img src="Samsung Photography Masterclass – Fotografia Samsung.jpg" alt="James Thompson profile photo" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">James Thompson</h4>
+                                <div class="testimonial__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial__text">"Celebrated our anniversary here and it was perfect. The ambiance, the food, the wine selection - everything exceeded our expectations. Highly recommend!"</blockquote>
+                    </article>
+
+                    <!-- Testimonial 3 -->
+                    <article class="testimonial__card">
+                        <div class="testimonial__header">
+                            <img src="girl 2.jpg" alt="Emily Rodriguez profile photo" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Emily Rodriguez</h4>
+                                <div class="testimonial__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial__text">"The best Italian cuisine I have had outside of Italy. The pasta is made fresh daily, and you can taste the difference. A true gem in the culinary scene."</blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== RESERVATION SECTION ========== -->
+        <section class="reservation section" id="reservation">
+            <div class="reservation__bg">
+                <div class="container">
+                    <div class="reservation__container">
+                        <div class="reservation__info">
+                            <span class="section__subtitle section__subtitle--light">Reservation</span>
+                            <h2 class="section__title section__title--light">Book Your Table</h2>
+                            <p class="reservation__text">Reserve your spot for an unforgettable dining experience. We look forward to welcoming you.</p>
+
+                            <div class="reservation__contact">
+                                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                                <p><i class="fas fa-envelope"></i> reservations@savoria.com</p>
+                            </div>
+                        </div>
+
+                        <form class="reservation__form" action="#" method="post">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form__input" placeholder="John Doe" required>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form__input" placeholder="john@example.com" required>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="phone" class="form__label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form__input" placeholder="+1 (555) 000-0000" required>
+                            </div>
+
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="date" class="form__label">Date</label>
+                                    <input type="date" id="date" name="date" class="form__input" required>
+                                </div>
+
+                                <div class="form__group">
+                                    <label for="time" class="form__label">Time</label>
+                                    <select id="time" name="time" class="form__input" required>
+                                        <option value="">Select time</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="17:30">5:30 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="18:30">6:30 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="19:30">7:30 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="20:30">8:30 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="guests" class="form__label">Number of Guests</label>
+                                <select id="guests" name="guests" class="form__input" required>
+                                    <option value="">Select guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6+ People</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <span class="section__subtitle">Contact</span>
+                <h2 class="section__title">Get In Touch</h2>
+
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Address</h4>
+                                <p>123 Gourmet Avenue<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 765-4321</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Email</h4>
+                                <p>info@savoria.com<br>reservations@savoria.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Thu: 5:00 PM - 10:00 PM<br>Fri - Sun: 5:00 PM - 11:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact__map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9476519598093!2d-73.99223368459418!3d40.74844097932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9aeb1c6b5%3A0x35b1cfbc89a6097f!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635787214367!5m2!1sen!2sus"
+                            width="100%"
+                            height="400"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            title="Savoria Restaurant Location"
+                            class="contact__iframe">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#home" class="footer__logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Savoria</span>
+                    </a>
+                    <p class="footer__description">Experience the art of fine dining where every dish tells a story and every moment becomes a cherished memory.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__title">Services</h4>
+                    <ul class="footer__list">
+                        <li><a href="#reservation">Reservations</a></li>
+                        <li><a href="#">Private Events</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__newsletter">
+                    <h4 class="footer__title">Newsletter</h4>
+                    <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                    <form class="footer__form" action="#" method="post">
+                        <input type="email" class="footer__input" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn--primary"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 Savoria Restaurant. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
